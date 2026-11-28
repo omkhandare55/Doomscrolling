@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ScrollStop</string>
+    <string name="accessibility_service_description">ScrollStop monitors active apps to detect short-form doomscrolling (Shorts &amp; Reels) and applies user-defined pause timers and focus limits.</string>
+</resources>
